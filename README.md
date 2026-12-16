@@ -125,6 +125,6 @@ Maux Music Server runs standalone against your local music library. When metadat
 
 ## License & Trademarks
 
-Maux Music Server is licensed under the Business Source License 1.1 (changing to Apache License 2.0 on the Change Date). See [LICENSE](LICENSE) for full terms. Binary `.deb` packages bundle the Node.js runtime under its MIT license (installed to `/usr/share/doc/maux-server/NODE_LICENSE`).
+Maux Music Server is licensed under the MIT License. See [LICENSE](LICENSE) for full terms. Binary `.deb` packages bundle the Node.js runtime under its MIT license (installed to `/usr/share/doc/maux-server/NODE_LICENSE`).
 
 Maux Music Server is an independent project and is not affiliated with, endorsed by, or sponsored by Apple, Google, MusicBrainz, the Wikimedia Foundation, LRCLIB, ListenBrainz, or any other third-party service or trademark holder mentioned in this repository.
